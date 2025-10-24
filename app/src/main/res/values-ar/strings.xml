@@ -1,0 +1,14 @@
+<resources>
+    <string name="language_toggle">EN</string>
+    <string name="app_name">bank_misr_sign_in</string>
+    <string name="username_label">اسم المستخدم</string>
+    <string name="password_label">كلمة المرور</string>
+    <string name="forgot_link">نسيت اسم المستخدم/كلمة المرور؟</string>
+    <string name="login_button">تسجيل الدخول</string>
+    <string name="help_text">مزيد من المساعدة؟ </string>
+    <string name="contact_link">اتصل بنا</string>
+    <string name="feature_products">منتجاتنا</string>
+    <string name="feature_exchange">سعر الصرف</string>
+    <string name="feature_security">نصائح أمنية</string>
+    <string name="feature_atm">أقرب فرع أو ماكينة صراف آلي</string>
+</resources>
